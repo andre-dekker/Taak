@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Package xmlns="http://soap.sforce.com/2006/04/metadata">
+    <types>
+        <members>*</members>
+        <name>ApexClass</name>
+    </types>
+    <types>
+        <members>DevUser__c</members>
+        <name>CustomObject</name>
+    </types>
+    <types>
+        <members>DevUser__c.Bio__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>DevUser__c.ExternalId__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>DevUser__c.Login__c</members>
+        <name>CustomField</name>
+    </types>
+    <types>
+        <members>DevUser__c.Type__c</members>
+        <name>CustomField</name>
+    </types>
+        <types>
+        <members>DevUser__c-Layout de DevUser</members>
+        <name>Layout</name>
+    </types>
+    <version>64.0</version>
+</Package>
